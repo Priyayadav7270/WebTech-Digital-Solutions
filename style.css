@@ -1,0 +1,431 @@
+
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #fca311;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fca311;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 500px;
+    background: linear-gradient(120deg, #14213d, #0077b6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #fca311;
+    color: #14213d;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+/* Common Section Headings */
+.services h2,
+.about h2,
+.contact h2,
+.why-us h2,
+.projects h2 {
+    font-size: 32px;
+    color: #14213d;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.section-text {
+    margin-bottom: 35px;
+    color: #666;
+    text-align: center;
+}
+
+/* Services Section */
+.services {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    flex: 1 1 230px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    transform: translateY(-8px);
+}
+
+.service-box h3 {
+    color: #0077b6;
+    margin-bottom: 12px;
+}
+
+/* About Section */
+.about {
+    background-color: #eaf2f8;
+    padding: 70px 15%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #555;
+    font-size: 17px;
+}
+
+/* Why Choose Us Section */
+.why-us {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.why-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.why-box {
+    background-color: #f5f7fb;
+    padding: 30px 20px;
+    border-radius: 10px;
+    flex: 1 1 230px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.why-box:hover {
+    transform: translateY(-7px);
+}
+
+.why-box h3 {
+    color: #0077b6;
+    margin-bottom: 12px;
+}
+
+/* Projects Section */
+.projects {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #eaf2f8;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.project-box {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    flex: 1 1 230px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.project-box:hover {
+    transform: translateY(-8px);
+}
+
+.project-box h3 {
+    color: #0077b6;
+    margin-bottom: 12px;
+}
+
+.project-box span {
+    display: inline-block;
+    margin-top: 15px;
+    color: #fca311;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Contact Section */
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 25px;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.contact textarea {
+    resize: vertical;
+}
+
+.contact form .btn {
+    border: none;
+    cursor: pointer;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Back To Top Button */
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #fca311;
+    color: #14213d;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 99;
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background-color: #14213d;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .services,
+    .about,
+    .why-us,
+    .projects,
+    .contact {
+        padding: 45px 20px;
+    }
+
+    .service-container,
+    .why-container,
+    .project-container {
+        flex-direction: column;
+    }
+}
+
+/* Fix Why Choose Us Section */
+.why-us {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.why-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.why-box {
+    background-color: #f5f7fb;
+    padding: 30px 20px;
+    border-radius: 10px;
+    flex: 1 1 230px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.why-box:hover {
+    transform: translateY(-7px);
+}
+
+.why-box h3 {
+    color: #0077b6;
+    margin-bottom: 12px;
+}
+
+/* Fix Projects Section */
+.projects {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #eaf2f8;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.project-box {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    flex: 1 1 230px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.project-box:hover {
+    transform: translateY(-8px);
+}
+
+.project-box h3 {
+    color: #0077b6;
+    margin-bottom: 12px;
+}
+
+.project-box span {
+    display: inline-block;
+    margin-top: 15px;
+    color: #fca311;
+    font-weight: bold;
+}
+
+/* Section Headings */
+.why-us h2,
+.projects h2 {
+    font-size: 32px;
+    color: #14213d;
+    margin-bottom: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .why-us,
+    .projects {
+        padding: 45px 20px;
+    }
+
+    .why-container,
+    .project-container {
+        flex-direction: column;
+    }
+}
